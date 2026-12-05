@@ -10,7 +10,7 @@ Para você fazer, esta semana:
 
 - Ler o [material de estudo](../src/docs/aulas/CurvSup_Aula02.pdf);
 - Realizar a atividade proposta - [Exercícios Programados 02](../src/docs/eps/EP02_CS.pdf);
-- [Gabarito EP01](../src/docs/gabaritos/EP01_Gabarito_CS.pdf).
+- [Gabarito EP02](../src/docs/gabaritos/EP02_Gabarito_CS.pdf).
 
 Em caso de dúvida entre em contato com o tutor pela Sala de Tutoria.
 
